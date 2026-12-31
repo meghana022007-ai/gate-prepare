@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3441d4">
+<meta name="description" content="Your 57-week GATE CS 2028 study plan. Track weekly goals, mathematics and revision from January 2027.">
+<title>Gevora · Study Planner</title>
+<link rel="icon" href="favicon.png"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="nav">
+<a class="brand" href="./"><span class="mark" aria-hidden="true">G</span><span>gevora<span class="brand-dot">.</span></span></a>
+<span class="nav-title">Study planner</span>
+<a class="button pdf" href="study-planner.pdf" download>Download PDF</a>
+</div></header>
+<main class="page">
+<section class="intro">
+<div><p class="eyebrow">GATE CS 2028</p><h1>Your study plan</h1><p class="sub">4 January 2027 – February 2028</p></div>
+<button class="button jump" id="jump">Go to current week</button>
+</section>
+<section class="hero" aria-labelledby="planProgress">
+<div class="hero-main"><p class="hero-kicker">PREPARATION PROGRESS</p><h2 id="planProgress">Start with one week.</h2><p id="progressText">0 of 57 weeks complete</p><div class="hero-bar"><span id="progressFill"></span></div></div>
+<div class="ring" id="progressRing"><div><strong id="progressPercent">0%</strong><span>completed</span></div></div>
+</section>
+<div class="main-grid">
+<div class="primary">
+<section class="panel active-panel" aria-labelledby="activeTitle">
+<div class="week-top"><div id="weekContext"></div><div class="week-nav"><button class="icon-button" id="prevWeek" aria-label="Previous week">←</button><button class="icon-button" id="nextWeek" aria-label="Next week">→</button></div></div>
+<h2 id="activeTitle"></h2><p id="activeDates" class="date"></p>
+<div class="week-progress"><span id="weekCount"></span><span id="weekPercent"></span></div><div class="track"><span id="weekFill"></span></div>
+<div class="tasks" id="tasks"></div>
+<div class="active-actions"><button id="completeWeek" class="button primary-btn">Complete week</button><button id="clearWeek" class="button text-button">Reset week</button></div>
+</section>
+<section class="schedule" aria-labelledby="roadmapTitle">
+<div class="section-head"><div><h2 id="roadmapTitle">Full roadmap</h2><p>57 weeks · check in as you go</p></div><button id="toggleIncomplete" class="button filter" aria-pressed="false">Incomplete only</button></div>
+<div id="phaseTabs" class="tabs" role="group" aria-label="Filter roadmap by phase"></div>
+<div class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search weeks, subjects or topics" aria-label="Search weeks, subjects or topics"></div>
+<div id="weekList" class="week-list"></div><div id="empty" class="empty" hidden>No weeks match. Try a different search or filter.</div>
+</section>
+</div>
+<aside class="side">
+<section class="panel routine" aria-labelledby="routineTitle">
+<h2 id="routineTitle">Daily routine</h2><p class="sub">Set your available study time.</p>
+<div class="segmented" role="group" aria-label="Daily study duration"><button id="90" data-min="90">90 min</button><button id="120" data-min="120">120 min</button></div>
+<div id="routineList"></div><div class="total"><span>Total daily study</span><strong id="totalMinutes"></strong></div>
+</section>
+<section class="panel rhythm"><h2>Weekly rhythm</h2>
+<div class="rhythm-item"><span class="day">MON–FRI</span><div><strong>Core subject + aptitude</strong><p>Learn a concept, practise PYQs and review errors.</p></div></div>
+<div class="rhythm-item"><span class="day">SAT</span><div><strong>Engineering Mathematics</strong><p>Follow the maths goal for the selected week.</p></div></div>
+<div class="rhythm-item"><span class="day">SUN</span><div><strong>Test & review</strong><p>45–60 min practice; analyse errors for 30–60 min.</p></div></div>
+</section>
+<section class="panel milestones"><h2>Milestones</h2>
+<div id="milestones"></div>
+</section>
+<section class="panel note"><h2>Stay flexible</h2><p>Move the college-exam buffer to match your actual exams. From December, reserve a 3-hour slot for full mocks when possible. The final examination date is provisional.</p><p class="small">Progress is saved on this browser only.</p></section>
+</aside>
+</div>
+<footer>Based on the GATE 2027 CS syllabus. Adjust when the official GATE 2028 schedule is released.</footer>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="plan-data.js"></script><script src="app.js"></script>
+</body></html>
